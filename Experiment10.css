@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Navbar Container */
+.navbar {
+    background-color: #222222;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: relative;
+}
+
+/* Brand Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Center Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a,
+.nav-actions a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-actions a:hover {
+    text-decoration: underline;
+}
+
+/* Right Action Links (Cart & Login) */
+.nav-actions {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* Hide Hamburger & Checkbox on Desktop */
+.menu-toggle,
+.hamburger {
+    display: none;
+}
+
+/* Main Content Area */
+.content {
+    padding: 15px 10px;
+}
+
+.content h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 16px;
+}
+
+/* Mobile View (Responsive Media Query) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    /* Show Hamburger Icon in the Center */
+    .hamburger {
+        display: block;
+        order: 2;
+        font-size: 24px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .nav-actions {
+        order: 3;
+    }
+
+    /* Stacked Dropdown Menu */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        order: 4;
+        background-color: #333333;
+        text-align: center;
+        margin-top: 15px;
+        padding: 15px 0;
+        gap: 18px;
+    }
+
+    /* Toggle Menu Visibility When Hamburger is Clicked */
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
