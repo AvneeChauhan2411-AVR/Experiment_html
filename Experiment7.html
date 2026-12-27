@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu - Experiment 7</title>
+    <link rel="stylesheet" href="Experiment7.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Block element for full-width header -->
+        <header class="header">
+            My <span class="highlight">Website</span> Navigation
+        </header>
+
+        <!-- Navigation section -->
+        <nav class="navbar">
+            <!-- Row 1: Using display: inline-block -->
+            <ul class="nav-inline-block">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+<br>
+            <!-- Row 2: Using float: left -->
+            <ul class="nav-float">
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Messages</a></li>
+                <li><a href="#">Logout</a></li>
+            </ul>
+
+            <!-- Clear property to prevent layout collapse after floated elements -->
+            <div class="clear"></div>
+        </nav>
+    </div>
+
+</body>
+</html>

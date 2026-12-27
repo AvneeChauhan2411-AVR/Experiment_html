@@ -1,0 +1,78 @@
+/* Outer container matching the output box */
+.container {
+    border: 1px solid #333;
+    width: 90%;
+    margin: 20px auto;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* 1. BLOCK: Full-width section for the header */
+.header {
+    display: block;
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid #999;
+}
+
+/* 2. INLINE: Text element styled within the same line */
+.highlight {
+    display: inline;
+    color: #b22222;
+}
+
+/* Navigation wrapper */
+.navbar {
+    padding: 15px 10px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* 3. INLINE-BLOCK: Horizontal menu items keeping block features (padding/margin) */
+.nav-inline-block {
+    margin-bottom: 12px;
+}
+
+.nav-inline-block li {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.nav-inline-block a {
+    display: inline-block;
+    background-color: #9ecae1; /* Light blue */
+    color: #08519c;
+    text-decoration: none;
+    padding: 6px 10px;
+    font-size: 16px;
+}
+
+/* 4. FLOAT: Arranging navigation links side by side */
+.nav-float li {
+    float: left;
+    margin-right: 8px;
+}
+
+.nav-float a {
+    display: block;
+    background-color: #a1d99b; /* Light green */
+    color: #006d2c;
+    text-decoration: none;
+    padding: 6px 10px;
+    font-size: 16px;
+}
+
+/* Hover effect for better interactivity */
+.navbar a:hover {
+    opacity: 0.8;
+}
+
+/* 5. CLEAR: Prevents parent container from collapsing around floated items */
+.clear {
+    clear: both;
+}
